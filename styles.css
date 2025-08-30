@@ -1,0 +1,83 @@
+ body {
+            background-color: rgb(133, 215, 240);
+            /* height: 100vh; */
+            /* width: 100vw; */
+            /* margin: 0; */
+            padding: 5px;
+        }
+        #container {
+            border-radius: 5px;
+            background-color: rgb(0, 0, 48);
+            padding: 10px;
+            /* width: 400px; */
+            display: grid;
+            grid-template-columns: 4fr 1fr;
+            grid-template-rows: auto;
+            gap: 5px;
+        }
+
+        #screen {
+            border-radius: 5px;
+            background-color: rgb(66, 186, 255);
+            height: 80px;
+            /* width: 290px; */
+            margin-bottom: 5px;
+            padding: 5px;
+            align-content: center;
+            font-size: xx-large;
+            font-family: sans-serif;
+        }
+
+        #template {
+            display: grid;
+            grid-template-columns: auto auto auto auto;
+            gap: 5px;
+            height: 300px;
+        }
+
+        .item {
+            border-radius: 5px;
+            background-color: blue;
+            text-align: center;
+            align-content: center;
+            font: 2em sans-serif;
+            border-width: 0px;
+        }
+
+        .item:hover {
+            background-color: rgb(0, 132, 255);
+        }
+
+        #del {
+            border-radius: 5px;
+            border-width: 0px;
+            background-color: aliceblue;
+            height: 195px;
+            /* width: 60px; */
+            align-content: center;
+            text-align: center;
+        }
+
+        #del:hover {
+            background-color: gainsboro;
+        }
+
+        #clear {
+            border-radius: 5px;
+            border-width: 0px;
+            background-color: gold;
+            height: 195px;
+            /* width: 60px; */
+            align-content: center;
+            text-align: center;
+        }
+
+        #clear:hover {
+            background-color: rgb(255, 243, 76);
+        }
+
+        #equep {
+            display: grid;
+            align-content: center;
+            gap: 5px;
+        }
